@@ -12,6 +12,11 @@
 **Institution:** Jamia Hamdard  
 **Copyright:** Â© 2026 Huma Basheer Â· Jamia Hamdard Â· All Rights Reserved  
 
+## Quick Access (Phone, Mac, Linux & Windows)
+
+- **Phone (Android & iPhone), macOS & Linux:** Open **[https://huma-droid.github.io/hi-lab-download/](https://huma-droid.github.io/hi-lab-download/)** in Chrome or Safari and tap **Add to Home Screen / Install App**.
+- **Windows Laptop/PC:** Download `HI Lab Setup 1.0.0.exe` from **[Releases](https://github.com/huma-droid/hi-lab-download/releases/latest)**.
+
 ---
 
 ## Overview
@@ -69,5 +74,6 @@
 3. Double-click the downloaded `.exe` to launch **HI Lab**.
 
 ---
+
 
 
