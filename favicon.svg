@@ -1,0 +1,30 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="hieln-atom-bg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1e1b4b" />
+      <stop offset="50%" stop-color="#4338ca" />
+      <stop offset="100%" stop-color="#0d9488" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#hieln-atom-bg)" />
+  <rect x="0.75" y="0.75" width="62.5" height="62.5" rx="15.25" stroke="#ffffff" stroke-opacity="0.22" stroke-width="1.5" />
+  <g transform="rotate(-30 32 32)">
+    <ellipse cx="32" cy="32" rx="24" ry="9.5" stroke="#a5b4fc" stroke-opacity="0.75" stroke-width="1.5" />
+    <circle r="2.7" fill="#5eead4">
+      <animateMotion dur="3.6s" repeatCount="indefinite" path="M 8 32 A 24 9.5 0 1 1 56 32 A 24 9.5 0 1 1 8 32" />
+    </circle>
+  </g>
+  <g transform="rotate(30 32 32)">
+    <ellipse cx="32" cy="32" rx="24" ry="9.5" stroke="#5eead4" stroke-opacity="0.75" stroke-width="1.5" />
+    <circle r="2.7" fill="#c4b5fd">
+      <animateMotion dur="4.4s" begin="-1.4s" repeatCount="indefinite" path="M 8 32 A 24 9.5 0 1 1 56 32 A 24 9.5 0 1 1 8 32" />
+    </circle>
+  </g>
+  <g transform="rotate(90 32 32)">
+    <ellipse cx="32" cy="32" rx="24" ry="9.5" stroke="#e0e7ff" stroke-opacity="0.6" stroke-width="1.4" />
+    <circle r="2.5" fill="#ffffff">
+      <animateMotion dur="5.2s" begin="-2.6s" repeatCount="indefinite" path="M 8 32 A 24 9.5 0 1 1 56 32 A 24 9.5 0 1 1 8 32" />
+    </circle>
+  </g>
+  <text x="32" y="36" text-anchor="middle" fill="#ffffff" fill-opacity="0.88" font-family="'Cormorant Garamond', Georgia, serif" font-style="italic" font-weight="700" font-size="12.5" letter-spacing="0.5">HI</text>
+</svg>
